@@ -17,3 +17,6 @@ Databases & Cloud Deployment
 
 
 ![GitHub Contribution Grid Snake](https://raw.githubusercontent.com/bikhizlit/bikhizlit/output/github-contribution-grid-snake-dark.svg)
+
+
+[![Play Commit Dash](https://img.shields.io/badge/Play-Commit%20Dash-39D353?style=for-the-badge&logo=github&logoColor=white)](https://bikhizlit.github.io/)
