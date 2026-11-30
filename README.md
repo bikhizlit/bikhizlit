@@ -1,5 +1,9 @@
 <h1 align="center">   Namaste!<br>Bishal Subedi here!  </h1> <h3 align="center">Backend Developer  🇳🇵</h3> <p align="center">  </p> <p align="center"> <a href="https://github.com/bikhizlit"> <img src="https://komarev.com/ghpvc/?username=bikhizlit&color=00C7B7&style=flat-square&label=Profile+Views" /> </a><br> <img src="https://img.shields.io/github/followers/bikhizlit?label=Followers&style=flat-square&color=00C7B7" /> </p>
 
+<p align="center">
+  <img src="assets/stats.svg" alt="Profile stats" width="100%"/>
+</p>
+
 🛠️ Tech Stack & Tools
 
 Languages <br>Backend
