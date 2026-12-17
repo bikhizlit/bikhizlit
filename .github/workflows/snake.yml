@@ -1,3 +1,4 @@
+
 name: Generate Snake
 
 on:
@@ -21,8 +22,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23D4B85F&color_dots=%23E5E7EB,%23D4EBF7,%23A8D8F0,%2379BFE5,%2347677D
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23F2DEA0&color_dots=%23263746,%2347677D,%2379BFE5,%23A8D8F0,%23E5E7EB
 
       - name: push github-contribution-grid-snake.svg to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
