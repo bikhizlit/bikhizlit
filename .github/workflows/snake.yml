@@ -1,4 +1,3 @@
-
 name: Generate Snake
 
 on:
@@ -17,15 +16,14 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: generate-github-user-contribution-grid-snake-svg
+      - name: Generate terminal contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23D4B85F&color_dots=%23E5E7EB,%23D4EBF7,%23A8D8F0,%2379BFE5,%2347677D
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23F2DEA0&color_dots=%23263746,%2347677D,%2379BFE5,%23A8D8F0,%23E5E7EB
+            dist/github-contribution-terminal.svg?color_snake=#F2DEA0&color_dots=#263746,#47677D,#79BFE5,#A8D8F0,#E5E7EB
 
-      - name: push github-contribution-grid-snake.svg to output branch
+      - name: Publish contribution snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
