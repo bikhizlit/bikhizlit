@@ -19,7 +19,7 @@
   performance, and long-term maintainability.
 </p>
 
-## 🛠️ Tech Stack & Tools
+## ~/Tech-Stack&Tools
 
 ### Programming Languages
 
