@@ -96,15 +96,16 @@
 </p>
 
 
-## 🐍 Contribution Activity
+
+### <samp>~/contribution-activity</samp>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bikhizlit/bikhizlit/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/bikhizlit/bikhizlit/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
+  <img
+    width="100%"
+    src="https://raw.githubusercontent.com/bikhizlit/bikhizlit/output/github-contribution-terminal.svg"
+    alt="Contribution Activity"
+  />
 </p>
-
 
 <p align="center">
   <i>Build with purpose. Scale with confidence.</i>
