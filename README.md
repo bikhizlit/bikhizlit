@@ -14,14 +14,20 @@
   <samp>Architecture / Data / Infrastructure</samp>
 </p>
 
-<p align="center">
+<p align="center"><samp>
   Building backend systems with a focus on architecture, data integrity,
-  performance, and long-term maintainability.
+  performance, and long-term maintainability.</samp>
 </p>
 
-## ~/Tech-Stack&Tools
+<p align="center">
+  <a href="https://www.linkedin.com/in/bi-kh/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
+  </a>
+</p>
 
-### Programming Languages
+## <samp>~/tech-stack</samp>
+
+### <samp>Programming Languages</samp>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
@@ -30,7 +36,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
-### Backend & Frameworks
+### <samp>Backend & Frameworks</samp>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white" />
@@ -39,7 +45,7 @@
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
 </p>
 
-### Databases & Caching
+### <samp>Databases & Caching</samp>
 
 <p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
@@ -48,7 +54,7 @@
   <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" />
 </p>
 
-### ORM & Database Access
+### <samp>ORM & Database Access</samp>
 
 <p align="left">
   <img src="https://img.shields.io/badge/sqlc-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
@@ -58,7 +64,7 @@
   <img src="https://img.shields.io/badge/pgx-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-### API Development & Testing
+### <samp>API Development & Testing</samp>
 
 <p align="left">
   <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" />
@@ -68,7 +74,7 @@
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
 
-### Cloud, Storage & Deployment
+### <samp>Cloud, Storage & Deployment</samp>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Aiven-FF3554?style=for-the-badge&logo=aiven&logoColor=white" />
@@ -78,7 +84,7 @@
   <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
 </p>
 
-### DevOps & Development Tools
+### <samp>DevOps & Development Tools</samp>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
@@ -87,7 +93,7 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
-### Frontend
+### <samp>Frontend</samp>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
@@ -107,6 +113,6 @@
   />
 </p>
 
-<p align="center">
-  <i>Build with purpose. Scale with confidence.</i>
+<p align="center"><samp>
+  <i>Build with purpose. Scale with confidence.</i></samp>
 </p>
